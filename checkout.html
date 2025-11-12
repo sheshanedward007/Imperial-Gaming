@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        Checkout
+    </title>
+    <link rel="stylesheet" href="./css/commonstyles.css">
+    <link rel="icon" href="./img/icons/favicon-32x32.png">
+    <link rel="stylesheet" href="./css/checkout.css">
+</head>
+<body>
+    <header>
+        <div id="headimg-container">
+            <a href="html/index.html"><img src="./img/icons/imperial-logo.png" alt="Imperial Gaming logo"></a>
+        </div>
+    </header>
+
+    <main>
+        <p id="page-title">Checkout</p>
+
+
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Subtotal</th>
+                </tr>
+            </thead>
+            <tbody class="orderInfo"></tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3">Total</td>
+                    <td class="totalOrder">LKR 0.00</td>
+                </tr>
+            </tfoot>
+        </table>
+        <button id="clrbtn" class="clearCart">Clear Cart</button>
+        <button id="addfavbtn" class ="addFav">Add to Favourites</button>
+        <button id="applyfavbtn" class="applyFav">Apply Favourites</button>
+
+
+        <form>
+            <div>
+                <label for="fname">First Name: </label>
+                <input type="text" id="fname" placeholder="First Name" required pattern="[A-Za-z\s]+">
+            </div>
+            <br>
+            <div>
+                <label for="lname">Last Name: </label>
+                <input type="text" id="lname" placeholder="Last Name" required pattern="[A-Za-z\s]+">
+            </div>
+            <br>
+            <div>
+                <label for="contact">Contact No: </label>
+                <input type="tel" id="contact" placeholder="077 123 4567" required pattern="[0-9]{10}">
+            </div>
+            <br>
+            <div>
+                <label for="address">Address: </label>
+                <input type="text" id="address" placeholder="Delivery address" required pattern="[A-Za-z\s]+">
+            </div>
+            <br>
+            <div>
+                <label for="email">Email: </label>
+                <input type="email" id="email" placeholder="eg: john@gmail.com" required>
+            </div>
+            <br>
+            <div>
+                <label for="cardNo">Card No: </label>
+                <input type="text" id="cardNo" placeholder="1234-1234-1234-1234" required pattern="[0-9]{16}">
+            </div>
+            <br>
+            <div>
+                <label for="cvvNo">CVV No: </label>
+                <input type="text" id="cvvNo" placeholder="123 or 1234" required pattern="[0-9]{4}">
+            </div>
+            <button id="paybtn" type="submit" class="payNow">Place Order</button>
+            <input id="resetbtn" type="reset">
+        </form>
+
+
+    </main>
+
+    <footer>
+        <div id="footer-container">
+            <p id="footer-heading">Imperial Gaming</p>
+            <div id="hyperlink-box">
+                <!-- navigation -->
+                <div id="pagelink-section">
+                    <p>Pages</p>
+                    <a href="index.html">Home</a>
+                    <a href="games.html">Games</a>
+                    <a href="gamingperipherals.html">Consoles & Gaming Peripherals</a>
+                    <a href="gamesupcoming.html">Upcoming Games</a>
+                    <a href="events.html">Events</a>
+                    <a href="queries.html">Queries & FAQ</a>
+                    <a href="aboutus.html">About Us</a>
+                </div>
+    
+                <!-- contact -->
+                <div id="contact-box">
+                    <p>Contact Us</p>
+                    <div id="contact-box-branch">
+                        <p>Sentinel - Colombo</p>
+                        <div id="contact-box-line"><div id="contact-box-icon"><img src="./img/icons/phone-solid-60.png" alt="phone icon"></div><a href="tel :011 123 4567">+94 (011) 123 4567</a></div>
+                        <div id="contact-box-line"><div id="contact-box-icon"><img src="./img/icons/envelope-solid-60.png" alt="email icon"></div><a href="mailto:sentinel@imperial.lk">sentinel@imperial.lk</a></div>
+                    </div>
+                    <div id="contact-box-branch">
+                        <p>Valkyrie - Kandy</p>
+                        <div id="contact-box-line"><div id="contact-box-icon"><img src="./img/icons/phone-solid-60.png" alt="phone icon"></div><a href="tel :011 123 4567">+94 (011) 123 4567</a></div>
+                        <div id="contact-box-line"><div id="contact-box-icon"><img src="./img/icons/envelope-solid-60.png" alt="email icon"></div><a href="mailto:valkyrie@imperial.lk">valkyrie@imperial.lk</a></div>
+                    </div>
+                    <div id="contact-box-branch">
+                        <p>Knight - Galle</p>
+                        <div id="contact-box-line"><div id="contact-box-icon"><img src="./img/icons/phone-solid-60.png" alt="phone icon"></div><a href="tel :011 123 4567">+94 (011) 123 4567</a></div>
+                        <div id="contact-box-line"><div id="contact-box-icon"><img src="./img/icons/envelope-solid-60.png" alt="email icon"></div><a href="mailto:knight@imperial.lk">knight@imperial.lk</a></div>
+                    </div>
+                    <div id="contact-box-branch">
+                        <p>Titan - Anuradhapura</p>
+                        <div id="contact-box-line"><div id="contact-box-icon"><img src="./img/icons/phone-solid-60.png" alt="phone icon"></div><a href="tel :011 123 4567">+94 (011) 123 4567</a></div>
+                        <div id="contact-box-line"><div id="contact-box-icon"><img src="./img/icons/envelope-solid-60.png" alt="email icon"></div><a href="mailto:titan@imperial.lk">titan@imperial.lk</a></div>
+                    </div>
+                </div>
+    
+                <!-- Social media -->
+                 <div id="social-box">
+                    <p>Socials</p>
+                    <a target="_blank" href="https://www.instagram.com"><div id="social-box-icon"><img src="./img/icons/instagram-alt-logo-120.png" alt="Instagram"></div></a>
+                    <a target="_blank" href="https://www.facebook.com"><div id="social-box-icon"><img src="./img/icons/facebook-square-logo-120.png" alt="Facebook"></div></a>
+                    <a target="_blank" href="https://www.youtube.com"><div id="social-box-icon"><img src="./img/icons/youtube-logo-120.png" alt="Youtube"></div></a>
+                    <a target="_blank" href="https://www.tiktok.com"><div id="social-box-icon"><img src="./img/icons/tiktok-logo-120.png" alt="Tiktok"></div></a>
+                 </div>
+    
+            </div>
+            <div id="copyright-box"><div id="copyright-icon"><img src="./img/icons/copyright-regular-60.png" alt="copyright icon"></div><p>2024. All rights reserved</p></div>
+         </div>
+     </footer>
+
+    <nav>
+        <div id="navbar">
+            <a href="index.html"><div id="box">Home</div></a>
+            <a href="games.html"><div id="box">Games</div></a>
+            <a href="gamingperipherals.html"><div id="box">Consoles & Peripherals</div></a>
+            <a href="order.html"><div id="box">Computer Parts</div></a>
+            <a href="gamesupcoming.html"><div id="box">Upcoming Games</div></a>
+            <a href="events.html"><div id="box">Events</div></a>
+            <a href="queries.html"><div id="box">Queries & FAQ</div></a>
+            <a href="aboutus.html"><div id="box">About Us</div></a>
+        </div>
+    </nav>
+    <script src="script/checkout.js"></script>
+</body>
+</html>
